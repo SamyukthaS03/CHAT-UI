@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beige Minimal Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h3>Chats</h3>
+            <div class="search-wrapper">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+        <div class="contact-list" id="contactList">
+            </div>
+    </aside>
+
+    <main class="chat-main">
+        <header class="chat-header">
+            <div class="current-user" id="activeChatHeader">
+                <div class="avatar" id="headerAvatar">?</div>
+                <div>
+                    <h4 id="headerName">Select a contact</h4>
+                    <span class="status">Online</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="message-display" id="chatDisplay">
+            <div class="empty-state">Select a contact to start chatting</div>
+        </div>
+
+        <footer class="input-area">
+            <label class="icon-btn">
+                <i class="ph ph-paperclip"></i>
+                <input type="file" hidden id="fileInput">
+            </label>
+            <input type="text" id="userInput" placeholder="Type a message..." autocomplete="off">
+            <button class="icon-btn"><i class="ph ph-microphone"></i></button>
+            <button id="sendBtn" class="send-btn"><i class="ph ph-paper-plane-right"></i></button>
+        </footer>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
